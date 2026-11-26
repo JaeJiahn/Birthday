@@ -1,0 +1,180 @@
+
+/* GENERAL */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f0fa;
+    color: #292431;
+    min-height: 100vh;
+}
+
+/* HEADER */
+header {
+    background-color: #302a38;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h2 {
+    font-size: 28px;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #e3d9f0;
+    font-size: 14px;
+}
+
+/* NAVIGATION */
+.navbar {
+    background-color: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.navbar a {
+    display: block;
+    text-decoration: none;
+    color: #302a38;
+    padding: 16px 25px;
+    transition: 0.3s;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    background-color: #eee5f8;
+    color: #9879c0;
+}
+
+/* PICTURES PAGE */
+.pictures-container {
+    min-height: 65vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* GIFT CARD */
+.gift-card {
+    background-color: white;
+    width: 100%;
+    max-width: 550px;
+    text-align: center;
+    padding: 55px 35px;
+    border-radius: 20px;
+    border: 1px solid #e8ddf3;
+    box-shadow: 0 8px 25px rgba(120, 90, 150, 0.12);
+    position: relative;
+    z-index: 1;
+}
+
+.gift-icon {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.gift-card h1 {
+    color: #9879c0;
+    font-size: 30px;
+    margin-bottom: 18px;
+}
+
+.gift-card p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #51495b;
+    margin-bottom: 25px;
+}
+
+.gift-note {
+    display: inline-block;
+    background-color: #f4f0fa;
+    color: #9879c0;
+    padding: 12px 20px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-style: italic;
+}
+
+/* DECORATIONS */
+.decoration {
+    position: absolute;
+    color: #b69bd6;
+    pointer-events: none;
+}
+
+.star {
+    top: 15%;
+    left: 18%;
+    font-size: 40px;
+}
+
+.sparkle {
+    bottom: 18%;
+    right: 20%;
+    font-size: 55px;
+}
+
+.heart {
+    top: 22%;
+    right: 18%;
+    font-size: 35px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #302a38;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+footer p {
+    margin-bottom: 8px;
+}
+
+footer small {
+    color: #d4c8e3;
+}
+
+/* RESPONSIVE */
+@media screen and (max-width: 600px) {
+
+    .navbar a {
+        padding: 14px 12px;
+        font-size: 14px;
+    }
+
+    .gift-card {
+        padding: 40px 22px;
+    }
+
+    .gift-card h1 {
+        font-size: 25px;
+    }
+
+    .star {
+        left: 5%;
+    }
+
+    .heart {
+        right: 5%;
+    }
+
+}

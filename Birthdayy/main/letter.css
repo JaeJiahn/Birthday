@@ -1,0 +1,289 @@
+
+/* Basic page setup */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f4f0fa;
+    color: #292431;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+/* Navigation header */
+header {
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ffffff;
+    border-bottom: 1px solid #e8e0f0;
+}
+
+header h2 {
+    font-size: 20px;
+    color: #302a38;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 28px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #77717e;
+    font-size: 13px;
+    transition: 0.2s;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    color: #9475bd;
+}
+
+/* Main content */
+main {
+    max-width: 850px;
+    margin: auto;
+    padding: 70px 25px;
+}
+
+/* Introduction */
+.intro {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.eyebrow {
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: #9879c0;
+    margin-bottom: 15px;
+}
+
+.intro h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.intro h1 span {
+    color: #a88acb;
+}
+
+.intro > p:last-child {
+    font-size: 14px;
+    color: #827c89;
+    line-height: 1.7;
+}
+
+/* Envelope section */
+#envelope-section {
+    text-align: center;
+    padding: 35px 15px;
+    transition: opacity 0.4s, transform 0.4s;
+}
+
+.envelope {
+    width: 145px;
+    height: 105px;
+    background: #c7b3e2;
+    margin: 0 auto 30px;
+    border-radius: 8px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 10px 20px rgba(90, 65, 120, 0.12);
+}
+
+.envelope::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    border-left: 72px solid transparent;
+    border-right: 72px solid transparent;
+    border-top: 55px solid #ae93d0;
+}
+
+.envelope-icon {
+    font-size: 43px;
+    color: #ffffff;
+    z-index: 1;
+    margin-top: 15px;
+}
+
+.envelope-heart {
+    position: absolute;
+    top: 48px;
+    z-index: 2;
+    color: #ffffff;
+    font-size: 21px;
+}
+
+#envelope-section h2 {
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+#envelope-section p {
+    font-size: 13px;
+    color: #827c89;
+    margin-bottom: 25px;
+}
+
+button {
+    padding: 15px 27px;
+    background: #a88acb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #8e6db7;
+    transform: translateY(-2px);
+}
+
+/* Letter paper */
+#letter-section {
+    display: none;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.7s, transform 0.7s;
+}
+
+#letter-section.show {
+    display: block;
+    animation: letterAppear 0.7s forwards;
+}
+
+@keyframes letterAppear {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.letter-paper {
+    max-width: 680px;
+    margin: auto;
+    background: #fffefa;
+    border: 1px solid #e8dfef;
+    border-radius: 5px;
+    padding: 35px 45px;
+    box-shadow: 0 12px 35px rgba(65, 42, 90, 0.08);
+}
+
+/* Letter header and footer */
+.letter-top,
+.letter-bottom {
+    display: flex;
+    justify-content: space-between;
+    color: #a487ce;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.letter-top {
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e9e1ef;
+}
+
+.letter-bottom {
+    padding-top: 20px;
+    border-top: 1px solid #e9e1ef;
+}
+
+/* Actual letter text */
+.letter-content {
+    padding: 30px 5px;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    line-height: 2;
+    color: #413b46;
+
+    /* Keeps long letters scrollable */
+    max-height: 550px;
+    overflow-y: auto;
+    padding-right: 15px;
+}
+
+.letter-content::-webkit-scrollbar {
+    width: 5px;
+}
+
+.letter-content::-webkit-scrollbar-thumb {
+    background: #c7b3e2;
+    border-radius: 10px;
+}
+
+.letter-content p {
+    margin-bottom: 20px;
+}
+
+.greeting {
+    font-size: 19px;
+    font-weight: bold;
+    color: #8767ad;
+}
+
+.closing {
+    margin-top: 35px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 30px;
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #a49aaa;
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 22px 15px;
+    }
+
+    .navbar ul {
+        gap: 18px;
+    }
+
+    .navbar a {
+        font-size: 12px;
+    }
+
+    main {
+        padding: 50px 18px;
+    }
+
+    .intro h1 {
+        font-size: 30px;
+    }
+
+    .letter-paper {
+        padding: 25px 20px;
+    }
+
+    .letter-content {
+        font-size: 14px;
+        max-height: 500px;
+    }
+}

@@ -1,0 +1,415 @@
+
+/* Basic page setup */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f4f0fa;
+    color: #292431;
+    font-family: Arial, sans-serif;
+}
+
+/* Navigation bar */
+header {
+    background: #ffffff;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e8e0f0;
+}
+
+.logo {
+    text-decoration: none;
+    color: #302a38;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #a88acb;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #77717e;
+    font-size: 13px;
+    transition: 0.2s;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    color: #9475bd;
+}
+
+/* Main content width */
+main {
+    max-width: 1150px;
+    margin: auto;
+    padding: 0 35px;
+}
+
+/* Main birthday section */
+.hero {
+    min-height: 540px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 65px 0;
+}
+
+.hero-text {
+    flex: 1;
+    max-width: 540px;
+}
+
+.eyebrow {
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: #9879c0;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 5vw, 58px);
+    line-height: 1.15;
+    margin-bottom: 22px;
+    letter-spacing: -2px;
+}
+
+.hero h1 span {
+    display: block;
+    color: #9a7abb;
+}
+
+.hero-description {
+    font-size: 14px;
+    line-height: 1.9;
+    color: #77717e;
+    max-width: 440px;
+    margin-bottom: 30px;
+}
+
+.main-button {
+    display: inline-block;
+    padding: 15px 23px;
+    background: #a88acb;
+    color: #ffffff;
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: 0.2s;
+}
+
+.main-button:hover {
+    background: #8e6db7;
+    transform: translateY(-3px);
+}
+
+/* Decorative birthday card */
+.hero-art {
+    flex: 0 0 370px;
+    height: 390px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.birthday-card {
+    width: 255px;
+    height: 320px;
+    background: #ffffff;
+    border: 1px solid #e5d9f0;
+    box-shadow: 12px 15px 0 #dfd2ee;
+    border-radius: 5px;
+    text-align: center;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transform: rotate(3deg);
+}
+
+.card-top {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #9879c0;
+    font-weight: bold;
+}
+
+.birthday-cake {
+    font-size: 75px;
+    margin: 25px 0 15px;
+}
+
+.birthday-card h2 {
+    font-size: 32px;
+    line-height: 1.15;
+    color: #302a38;
+}
+
+.card-divider {
+    width: 45px;
+    height: 2px;
+    background: #b59bd4;
+    margin: 20px 0;
+}
+
+.card-bottom {
+    font-size: 8px;
+    letter-spacing: 2px;
+    color: #9b91a5;
+}
+
+.art-decoration {
+    position: absolute;
+    color: #a88acb;
+    font-size: 32px;
+}
+
+.decoration-one {
+    top: 20px;
+    left: 30px;
+}
+
+.decoration-two {
+    bottom: 35px;
+    right: 20px;
+}
+
+.decoration-three {
+    top: 70px;
+    right: 15px;
+}
+
+/* Welcome section */
+.welcome-section {
+    text-align: center;
+    max-width: 650px;
+    margin: 25px auto 100px;
+}
+
+.welcome-section h2 {
+    font-size: 28px;
+    margin-bottom: 18px;
+}
+
+.welcome-section > p:last-child {
+    color: #77717e;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* Explore section */
+.explore-section {
+    margin-bottom: 100px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 30px;
+    gap: 20px;
+}
+
+.section-heading h2 {
+    font-size: 28px;
+}
+
+.section-note {
+    font-size: 12px;
+    color: #827c89;
+}
+
+/* Destination cards */
+.destination-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.destination-card {
+    background: #ffffff;
+    padding: 28px 25px;
+    border: 1px solid #e7deef;
+    border-radius: 10px;
+    min-height: 260px;
+    transition: 0.25s;
+}
+
+.destination-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(65, 42, 90, 0.08);
+    border-color: #c5b1e0;
+}
+
+.destination-icon {
+    font-size: 30px;
+    color: #a88acb;
+    margin-bottom: 25px;
+}
+
+.card-number {
+    font-size: 9px;
+    color: #9879c0;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.destination-card h3 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.destination-card > p:not(.card-number) {
+    color: #827c89;
+    font-size: 13px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.destination-card a {
+    display: inline-block;
+    text-decoration: none;
+    color: #8d6cb6;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.destination-card a span {
+    margin-left: 5px;
+}
+
+/* Final birthday message */
+.closing-section {
+    text-align: center;
+    max-width: 550px;
+    margin: 0 auto 90px;
+    padding: 45px 25px;
+    background: #ebe3f5;
+    border-radius: 12px;
+}
+
+.closing-heart {
+    font-size: 35px;
+    color: #9879c0;
+}
+
+.closing-section h2 {
+    font-size: 26px;
+    margin: 15px 0;
+}
+
+.closing-section > p {
+    font-size: 13px;
+    color: #77717e;
+    line-height: 1.8;
+}
+
+.closing-section .signature {
+    margin-top: 20px;
+    color: #8d6cb6;
+    font-family: Georgia, serif;
+    font-style: italic;
+}
+
+/* Footer */
+footer {
+    background: #ffffff;
+    border-top: 1px solid #e8e0f0;
+    text-align: center;
+    padding: 25px;
+    color: #9b91a5;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+footer span {
+    display: block;
+    margin-top: 10px;
+    color: #a88acb;
+    font-size: 15px;
+}
+
+/* Mobile layout */
+@media (max-width: 750px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 22px 15px;
+    }
+
+    .navbar ul {
+        gap: 20px;
+    }
+
+    .navbar a {
+        font-size: 12px;
+    }
+
+    main {
+        padding: 0 20px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 55px 0 30px;
+        gap: 25px;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-art {
+        flex-basis: auto;
+        width: 100%;
+        height: 350px;
+    }
+
+    .welcome-section {
+        margin: 45px auto 75px;
+    }
+
+    .section-heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .destination-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .destination-card {
+        min-height: auto;
+    }
+
+    .closing-section {
+        margin-bottom: 60px;
+    }
+}

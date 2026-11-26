@@ -1,0 +1,534 @@
+
+/* =========================
+   BASIC PAGE SETUP
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: #f4f0fa;
+    color: #292431;
+    overflow-x: hidden;
+    padding: 110px 20px 40px;
+}
+
+
+/* =========================
+   NAVIGATION BAR
+========================= */
+
+.navbar {
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ffffff;
+    border-bottom: 1px solid #e8e0f0;
+    z-index: 10;
+}
+
+.logo {
+    color: #302a38;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #a88acb;
+}
+
+.navbar ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 30px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #77717e;
+    font-size: 13px;
+    transition: 0.2s;
+}
+
+.navbar ul a:hover,
+.navbar ul a.active {
+    color: #9475bd;
+}
+
+
+/* =========================
+   DECORATIVE BACKGROUND
+========================= */
+
+.background-decor span {
+    position: fixed;
+    color: #c5b1e8;
+    font-size: 28px;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.background-decor span:nth-child(1) {
+    top: 10%;
+    left: 8%;
+}
+
+.background-decor span:nth-child(2) {
+    top: 25%;
+    right: 9%;
+}
+
+.background-decor span:nth-child(3) {
+    bottom: 15%;
+    left: 12%;
+}
+
+.background-decor span:nth-child(4) {
+    bottom: 25%;
+    right: 8%;
+}
+
+.background-decor span:nth-child(5) {
+    top: 65%;
+    right: 18%;
+}
+
+
+/* =========================
+   MAIN QUIZ CARD
+========================= */
+
+.quiz-container {
+    width: 100%;
+    max-width: 750px;
+    margin: 20px auto;
+    padding: 40px;
+    background: #ffffff;
+    border: 1px solid #e5dcef;
+    border-radius: 22px;
+    box-shadow: 0 12px 35px rgba(65, 42, 90, 0.10);
+    position: relative;
+    z-index: 1;
+}
+
+
+/* =========================
+   BIRTHDAY HEADING
+========================= */
+
+header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.top-label {
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: #9272bb;
+    margin-bottom: 13px;
+}
+
+header h1 {
+    font-size: 38px;
+    line-height: 1.15;
+    color: #28232f;
+}
+
+header h1 span {
+    color: #a487ce;
+}
+
+.subtitle {
+    font-size: 13px;
+    color: #827c89;
+    line-height: 1.6;
+    margin-top: 12px;
+}
+
+
+/* =========================
+   QUIZ SCREEN TRANSITIONS
+========================= */
+
+.screen {
+    display: none;
+    animation: fadeIn 0.35s ease;
+}
+
+.screen.active {
+    display: block;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =========================
+   STARTING SCREEN
+========================= */
+
+#start-screen {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.cake {
+    font-size: 65px;
+    margin-bottom: 15px;
+}
+
+#start-screen h2,
+#result-screen h2,
+#review-screen h2 {
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+#start-screen p {
+    color: #77717e;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+#start-screen .small-note {
+    color: #a487ce;
+    font-size: 12px;
+    margin-top: 10px;
+    margin-bottom: 25px;
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+button {
+    width: 100%;
+    border: none;
+    border-radius: 10px;
+    padding: 15px;
+    background: #a88acb;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+button:hover:not(:disabled) {
+    background: #8e6db7;
+    transform: translateY(-2px);
+}
+
+button:disabled {
+    background: #d5c9e4;
+    cursor: not-allowed;
+}
+
+
+/* =========================
+   QUESTION INFORMATION
+========================= */
+
+.quiz-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    font-weight: bold;
+    color: #8d7ba7;
+    margin-bottom: 12px;
+}
+
+.progress-bar {
+    height: 7px;
+    width: 100%;
+    background: #eee8f5;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 25px;
+}
+
+#progress {
+    height: 100%;
+    width: 5%;
+    background: #a88acb;
+    border-radius: 20px;
+    transition: width 0.3s ease;
+}
+
+.round-label {
+    font-size: 10px;
+    color: #a487ce;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+#question {
+    font-size: 21px;
+    line-height: 1.5;
+    margin-bottom: 22px;
+}
+
+
+/* =========================
+   ANSWER CHOICES
+========================= */
+
+.choices {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+}
+
+.choice {
+    width: 100%;
+    padding: 15px;
+    text-align: left;
+    background: #faf9fc;
+    color: #38313f;
+    border: 1px solid #e7e0ee;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: normal;
+    letter-spacing: 0;
+    line-height: 1.5;
+    transform: none;
+}
+
+.choice:hover:not(:disabled) {
+    background: #f1ebf9;
+    border-color: #a88acb;
+    color: #604580;
+    transform: none;
+}
+
+.choice.selected {
+    background: #eee5f8;
+    border: 1px solid #a88acb;
+    color: #604580;
+}
+
+.choice.correct {
+    background: #e9f5eb;
+    border: 1px solid #7bb58a;
+    color: #326b40;
+}
+
+.choice.wrong {
+    background: #fbeaea;
+    border: 1px solid #d88b8b;
+    color: #9a3d3d;
+}
+
+.feedback {
+    min-height: 25px;
+    margin: 15px 0;
+    font-size: 13px;
+    font-weight: bold;
+    text-align: center;
+}
+
+#next-btn {
+    margin-top: 5px;
+}
+
+
+/* =========================
+   RESULT SCREEN
+========================= */
+
+#result-screen {
+    text-align: center;
+}
+
+.result-icon {
+    font-size: 55px;
+    margin-bottom: 10px;
+}
+
+.score-circle {
+    width: 145px;
+    height: 145px;
+    margin: 25px auto;
+    border: 7px solid #e6dcf2;
+    background: #f6f1fb;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.score-circle h3 {
+    font-size: 35px;
+    color: #8462ad;
+}
+
+.score-circle p {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #898090;
+    margin-top: 5px;
+}
+
+#result-title {
+    font-size: 19px;
+    margin-bottom: 10px;
+    color: #8462ad;
+}
+
+#result-message {
+    font-size: 13px;
+    line-height: 1.6;
+    color: #77717e;
+    margin-bottom: 20px;
+}
+
+.result-details {
+    display: flex;
+    justify-content: center;
+    gap: 55px;
+    margin-bottom: 25px;
+}
+
+.result-details div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.result-details strong {
+    font-size: 24px;
+}
+
+.result-details span {
+    font-size: 11px;
+    color: #898090;
+}
+
+.secondary-btn {
+    margin-top: 10px;
+    background: #292431;
+}
+
+.secondary-btn:hover:not(:disabled) {
+    background: #48404f;
+}
+
+
+/* =========================
+   ANSWER REVIEW
+========================= */
+
+.review-item {
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 10px;
+    background: #faf9fc;
+    border: 1px solid #e7e0ee;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.review-item p {
+    margin-top: 5px;
+}
+
+.review-item .right-answer {
+    color: #438653;
+}
+
+.review-item .wrong-answer {
+    color: #b94c4c;
+}
+
+#back-btn {
+    margin-top: 15px;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    text-align: center;
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #aaa0b5;
+    margin-top: 35px;
+}
+
+
+/* =========================
+   MOBILE RESPONSIVENESS
+========================= */
+
+@media screen and (max-width: 600px) {
+
+    /* Navigation */
+    .navbar {
+        padding: 18px 15px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar ul {
+        gap: 20px;
+    }
+
+    .navbar a {
+        font-size: 12px;
+    }
+
+    /* Page spacing */
+    body {
+        padding: 120px 15px 25px;
+    }
+
+    /* Quiz card */
+    .quiz-container {
+        padding: 25px 20px;
+        margin: 15px auto;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    #question {
+        font-size: 18px;
+    }
+
+    .quiz-info {
+        font-size: 10px;
+    }
+
+    .result-details {
+        gap: 40px;
+    }
+}

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday, Taka- ! 🎂</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background-decor">
+        <span>✦</span>
+        <span>♡</span>
+        <span>✧</span>
+        <span>✦</span>
+        <span>♡</span>
+    </div>
+
+     <!-- Navigation -->
+    <nav class="navbar">
+        <a href="home.html" class="logo">a little something ♡</a>
+
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="letter.html">Letter</a></li>
+            <li><a href="pictures.html">Pictures</a></li>
+            <li><a href="quiz.html" class="active">Quiz</a></li>
+        </ul>
+    </nav>
+
+    <main class="quiz-container">
+
+        <!-- Birthday heading -->
+        <header>
+            <p class="top-label">A SPECIAL BIRTHDAY CHALLENGE</p>
+            <h1>How Well Do You<br>Know <span>Taka?</span></h1>
+            <p class="subtitle">
+                20 questions. One Mitsuya expert.
+                Let's see what you've got! 🥰
+            </p>
+        </header>
+
+        <!-- Starting screen -->
+        <section id="start-screen" class="screen active">
+            <div class="cake">🎂</div>
+            <h2>Birthday Quiz!</h2>
+            <p>
+                Think you know everything about
+                Takashi Mitsuya?
+            </p>
+            <p class="small-note">
+                No cheating. I'm watching you. REALLYYYY 👀
+            </p>
+            <button id="start-btn">LET'S START ♡</button>
+        </section>
+
+        <!-- Quiz screen -->
+        <section id="quiz-screen" class="screen">
+
+            <div class="quiz-info">
+                <span id="question-number">QUESTION 1 / 20</span>
+                <span id="score-display">Score: 0</span>
+            </div>
+
+            <div class="progress-bar">
+                <div id="progress"></div>
+            </div>
+
+            <p id="round-label" class="round-label"></p>
+
+            <h2 id="question">Question goes here</h2>
+
+            <div id="choices" class="choices"></div>
+
+            <p id="feedback" class="feedback"></p>
+
+            <button id="next-btn" disabled>
+                NEXT QUESTION →
+            </button>
+
+        </section>
+
+        <!-- Result screen -->
+        <section id="result-screen" class="screen">
+
+            <div class="result-icon">🎉</div>
+
+            <p class="top-label">QUIZ COMPLETED!</p>
+            <h2>Your Results Are In!</h2>
+
+            <div class="score-circle">
+                <h3 id="final-score">0/20</h3>
+                <p>YOUR SCORE</p>
+            </div>
+
+            <h3 id="result-title"></h3>
+            <p id="result-message"></p>
+
+            <div class="result-details">
+                <div>
+                    <strong id="correct-count">0</strong>
+                    <span>Correct</span>
+                </div>
+                <div>
+                    <strong id="wrong-count">0</strong>
+                    <span>Incorrect</span>
+                </div>
+            </div>
+
+            <button id="review-btn">SEE THE ANSWERS ♡</button>
+            <button id="restart-btn" class="secondary-btn">
+                TRY AGAIN ↻
+            </button>
+
+        </section>
+
+        <!-- Answer review screen -->
+        <section id="review-screen" class="screen">
+
+            <p class="top-label">THE ANSWER KEY</p>
+            <h2>Let's See How You Did!</h2>
+
+            <div id="answer-review"></div>
+
+            <button id="back-btn">BACK TO RESULTS</button>
+
+        </section>
+
+        <footer>
+            MADE WITH ♡ FOR A MITSUYA FAN OR MAYBE MORE THAN A FAN?<br> <small>(baka aircon ka na hindi pamaypay)</small>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
